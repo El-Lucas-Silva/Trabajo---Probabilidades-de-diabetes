@@ -6,7 +6,7 @@ El objetivo de este proyecto es dar probabilidades de padecer diabetes, basándo
 Tras escoger dichas variables, se busco información acerca del IMC y la cantidad de concentración de glucosa en sangre consideradas normales. Para luego, hacer pruebas con cantidades que entrarán en el rango normal (al igual que cantidades que lo excedieran).
 
 * IMC Normal: entre 18.5 y 24.9
-* Concentración normal de glucosa en sangre en 2 horas: entre 75 y 140
+* Concentración normal de glucosa en sangre en 2 horas: rondando 75
 
 Una vez se busco la información y se realizaron las pruebas, se llego a las siguientes conclusiones.
 
